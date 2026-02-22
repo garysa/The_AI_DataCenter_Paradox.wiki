@@ -49,6 +49,7 @@ Trillions of dollars are being poured into AI data centre infrastructure. Can th
 | [[Oracle-Too-Big-to-Fail]] | Is Oracle becoming the first tech TBTF? |
 | [[AGI-Existential-Risk-USA]] | AGI, first-mover advantage, and US national security |
 | [[Final-Thesis]] | Coming down to earth — the dot-com correction parallel |
+| [[The-Specialisation-Principle]] | **The foundational insight** — why narrow models coordinated is the only path |
 
 ---
 
