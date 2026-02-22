@@ -50,6 +50,11 @@ Trillions of dollars are being poured into AI data centre infrastructure. Can th
 | [[AGI-Existential-Risk-USA]] | AGI, first-mover advantage, and US national security |
 | [[Final-Thesis]] | Coming down to earth — the dot-com correction parallel |
 | [[The-Specialisation-Principle]] | **The foundational insight** — why narrow models coordinated is the only path |
+| [[Microsoft-Case-Study]] | The hidden OpenAI dependency — 45% of $625B backlog from one customer |
+| [[CoreWeave-Case-Study]] | The pure-play warning — GPU commoditisation and debt maturity cliff |
+| [[Meta-Case-Study]] | The open-source insurgent — self-funded, no counterparty risk |
+| [[Nvidia-Case-Study]] | The pick and shovel that actually works — $130B revenue, 70–75% margins |
+| [[SoftBank-Case-Study]] | The wildcard — Son's three-layer bet on OpenAI, Stargate, and ARM |
 
 ---
 
